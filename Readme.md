@@ -7,7 +7,7 @@ The effect highlights boxes on hover and moves a floating panel (`.anchor`) dyna
 
 ## 🌐 Live Demo
 
-👉 **Live Link:** []()
+👉 **Live Link:** [https://dileep-kumawat.github.io/Advanced-CSS-Anchor-Positioning/](https://dileep-kumawat.github.io/Advanced-CSS-Anchor-Positioning/)
 
 ---
 
